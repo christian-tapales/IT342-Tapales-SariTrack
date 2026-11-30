@@ -19,6 +19,7 @@ import {
   Sun,
   Moon
 } from 'lucide-react';
+import logoImg from '../../assets/saritrack_logo_icon.jpg';
 
 const Navbar = ({ user, onLogout }) => {
   const location = useLocation();
@@ -106,12 +107,7 @@ const Navbar = ({ user, onLogout }) => {
     <nav className="h-20 bg-white dark:bg-slate-900 border-b border-gray-100 dark:border-slate-800 flex items-center justify-between px-8 sticky top-0 z-50 shadow-sm transition-colors duration-300">
       {/* Left: Branding */}
       <div className="flex items-center gap-3">
-        <div className="bg-[#16A394] p-2 rounded-lg shadow-sm">
-          <ShoppingCart className="text-white w-6 h-6" />
-        </div>
-        <span className="text-2xl font-bold tracking-tight text-gray-800 dark:text-white">
-          Sari <span className="text-[#16A394]">Track</span>
-        </span>
+          <img src={logoImg} alt="SariTrack logo" className="h-6 w-6" />
       </div>
 
       {/* Middle: Navigation Links */}
